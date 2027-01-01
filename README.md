@@ -13,10 +13,8 @@ Finds the face in a photo and crops around it to the size you want. It can clear
 
 ## Install
 
-It isn't on npm yet, so install it from GitHub:
-
 ```sh
-npm install git+https://github.com/hamrask/photo-cropper-js.git
+npm install photo-cropper-js
 ```
 
 With Vite, also add the [one setting below](#setup-with-vite).
@@ -227,7 +225,7 @@ npm install
 npm run check     # build, then tests (Node 22.15 or newer)
 ```
 
-Commit `dist` along with your changes, because installing from GitHub uses it as it is.
+Commit `dist` along with your changes, because installing straight from GitHub uses it as it is.
 
 To try the library on your own photos, run `npm run build` here, then in `example/`: `npm install` and `npm run dev`.
 
