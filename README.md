@@ -242,4 +242,4 @@ None of these files are copied into this repo. [THIRD_PARTY.md](THIRD_PARTY.md) 
 
 ## Licence
 
-Not chosen yet. Until there is one, all rights are reserved.
+[MIT](LICENSE)

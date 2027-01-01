@@ -1,9 +1,9 @@
 {
   "name": "photo-cropper-js",
   "version": "0.1.0",
-  "private": true,
   "description": "Find the face in a photo and crop around it to the size you want, in the browser, one photo or many.",
-  "license": "UNLICENSED",
+  "license": "MIT",
+  "author": "Muhammed Hamras K",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/hamrask/photo-cropper-js.git"
