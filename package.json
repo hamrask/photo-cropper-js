@@ -1,0 +1,51 @@
+{
+  "name": "photo-cropper-js",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Find the face in a photo and crop around it to the size you want, in the browser, one photo or many.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hamrask/photo-cropper-js.git"
+  },
+  "type": "module",
+  "sideEffects": [
+    "./dist/worker.js"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./worker": "./dist/worker.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "THIRD_PARTY.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test",
+    "check": "npm run build && npm test",
+    "prepublishOnly": "npm run check"
+  },
+  "keywords": [
+    "face-crop",
+    "photo-crop",
+    "passport-photo",
+    "id-photo",
+    "avatar",
+    "background-removal",
+    "mediapipe",
+    "browser"
+  ],
+  "dependencies": {
+    "@mediapipe/tasks-vision": "0.10.35"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
