@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Photo cropper example</title>
+    <style>
+      body { font: 16px/1.5 system-ui, sans-serif; max-width: 60rem; margin: 2rem auto; padding: 0 1rem; }
+      form { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+      input[type="number"] { width: 6rem; }
+      #photos { display: flex; flex-wrap: wrap; gap: 1rem; }
+      figure { margin: 0; width: 12rem; }
+      img { max-width: 100%; background: repeating-conic-gradient(#ddd 0 25%, #fff 0 50%) 0 / 1rem 1rem; }
+      figcaption { font-size: 0.85rem; overflow-wrap: anywhere; }
+    </style>
+  </head>
+  <body>
+    <h1>Photo cropper example</h1>
+    <form>
+      <label>Photos <input id="files" type="file" accept="image/*" multiple /></label>
+      <label>Width <input id="width" type="number" min="1" value="413" /></label>
+      <label>Height <input id="height" type="number" min="1" value="531" /></label>
+      <label><input id="background" type="checkbox" /> Clear the background</label>
+    </form>
+    <p id="status" role="status">Loading the face model…</p>
+    <div id="photos"></div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
